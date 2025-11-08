@@ -13,7 +13,8 @@ namespace MauiAppHotell
                 {
                     fonts.AddFont("OpenSans-Regular.ttf", "OpenSansRegular");
                     fonts.AddFont("OpenSans-Semibold.ttf", "OpenSansSemibold");
-                });
+					fonts.AddFont("Delius-Regular.ttf", "Delius-Regular");
+				});
 
 #if DEBUG
     		builder.Logging.AddDebug();
